@@ -19,7 +19,7 @@ const HARDCODED_NAMES = {
   '\\ue010': 'Health',
   '\\ue011': 'Health Regen',
   '\\ue012': 'Heat / Heat Resistance',
-  '\\ue013': 'Pet Luck',
+  '\\ue013': 'Pet Growth',
   '\\ue014': 'Mending',
   '\\ue015': 'Mining Speed',
   '\\ue016': 'Mining Spread',
@@ -47,6 +47,7 @@ const HARDCODED_NAMES = {
   '\\ue02c': 'Crit Chance',
   '\\ue02d': 'Pull',
   '\\ue02e': 'Timber',
+  '\\ue02f': 'Bloodfrenzy (Fake Stat)',
 
   // SKILLS
   '\\ue050': 'Combat',
@@ -71,7 +72,7 @@ const HARDCODED_NAMES = {
   '\\u2716': 'X (Interpreted)',
   '\\ue066': 'Lock (Interpreted)',
   '\\ue067': 'Location',
-  '\\ue068': 'Fragged Item',
+  '\\ue068': 'Fragged/Enrichment',
 
   // MOBS
   '\\ue070': 'Airborne',
@@ -122,6 +123,11 @@ const HARDCODED_NAMES = {
   '\\ue09f': '(Unsure)',
   '\\ue100': 'Thunderstorm',
   '\\ue101': 'Tropical Rain',
+
+  // EMBLEMS
+  '\\ue102': 'Guilty Vote',
+  '\\ue103': 'Innocent Vote',
+  '\\ue104': 'Vote (unused)'
 };
 
 async function copyToClipboard(text, button) {
